@@ -1,0 +1,7 @@
+śledzenie postępu -> global liczba pozostałych prób, global czy wyjść 0/1
+
+reprezentacja graficzna i przebieg gry -> kolory(1..8) -> kolory w konsoli  
+
+porównywanie lista gracza -> [dobre pozycje(lista), dobre kolory (lista), czy wygrał 0/1]
+
+losowanie -> [1, 2, 3, 4] 4 z 8 cyfry to kolory
