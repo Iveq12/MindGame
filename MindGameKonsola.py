@@ -3,7 +3,7 @@
 Uruchomienie:  python konsola.py
 """
 
-from silnik import Gra
+from MindGameSilnik import Gra
 
 
 def normalizuj(tekst):
